@@ -1,0 +1,24 @@
+name: Validate
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-node@v6
+        with:
+          node-version: 22
+      - name: Check configs, models and plumes
+        run: node tools/validate.mjs
+      - name: Check that assets still build
+        env:
+          KX_DRAFT: 1
+        run: node tools/build-assets.mjs && node tools/validate.mjs
