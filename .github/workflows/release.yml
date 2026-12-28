@@ -1,0 +1,35 @@
+name: Release
+
+on:
+  push:
+    tags: ['v*']
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-node@v6
+        with:
+          node-version: 22
+      - run: node tools/validate.mjs
+      - name: Check that the tag matches the .version file
+        run: |
+          version=$(jq -r '.VERSION | "v\(.MAJOR).\(.MINOR).\(.PATCH)"' GameData/KXPropulsion/KXPropulsion.version)
+          test "$version" = "$GITHUB_REF_NAME"
+      - name: Package
+        run: |
+          cp LICENSE GameData/KXPropulsion/
+          zip -r "KXPropulsion-$GITHUB_REF_NAME.zip" GameData
+      - name: Publish
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          awk '/^## \[/{n++; next} /^\[/{next} n==1' CHANGELOG.md > notes.md
+          # Release pages keep every line break, so join wrapped lines.
+          perl -0pi -e 's/(?<=\S)\n *(?=[^\s#-])/ /g' notes.md
+          gh release create "$GITHUB_REF_NAME" "KXPropulsion-$GITHUB_REF_NAME.zip" \
+            --title "KX Propulsion $GITHUB_REF_NAME" --notes-file notes.md

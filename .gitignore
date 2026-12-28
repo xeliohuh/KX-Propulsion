@@ -1,0 +1,13 @@
+# Build output
+/dist/
+
+# Editors and operating systems
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Written by KSP and Module Manager when testing from a live install
+PartDatabase.cfg
+ModuleManager.*
+*.log
