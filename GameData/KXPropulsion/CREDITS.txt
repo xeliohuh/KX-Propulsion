@@ -1,9 +1,11 @@
 KX Propulsion is released under the MIT licence.
 
 The smoke is based on Rocket Smoke by Ishiaki, licensed under CC BY 4.0.
+  Copyright (c) 2026 Ishiaki
   Mod:     https://github.com/IshiakiZ/ksp-rocket-smoke
   Licence: https://creativecommons.org/licenses/by/4.0/
-  Changes: its ideas for smoke per propellant, pad steam, ice in trails and flame trenches were
+  Changes: its code for smoke per propellant, pad steam, ice in trails and flame trenches was
            adapted and changed. The smoke simulation and renderer are new.
+  Rocket Smoke comes as it is, with no warranty of any kind.
 
 Waterfall, which draws the plumes, is a separate mod: https://github.com/KSPModStewards/Waterfall

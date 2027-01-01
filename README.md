@@ -93,7 +93,7 @@ needs Direct3D 11, the default on Windows. Anywhere else, the mod uses the flat 
 
 1. Install [Waterfall](https://github.com/KSPModStewards/Waterfall/releases) 0.11 or later, along
    with the Module Manager version it needs.
-2. Download `KXPropulsion-v1.4.0.zip` from the [releases page](../../releases).
+2. Download `KXPropulsion-v1.4.1.zip` from the [releases page](../../releases).
 3. Copy the `KXPropulsion` folder from the zip's `GameData` into your own `GameData`.
 
 ```text
@@ -130,7 +130,8 @@ KX Propulsion is released under the [MIT licence](LICENSE).
 [Waterfall](https://github.com/KSPModStewards/Waterfall) draws the plumes. Engine sounds are played
 from your Waterfall and KSP installs, and no files from either are included here.
 
-The smoke is based on [Rocket Smoke](https://github.com/IshiakiZ/ksp-rocket-smoke) by Ishiaki,
-licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Its ideas for smoke per
-propellant, pad steam, ice in trails and flame trenches were adapted and changed for this mod. The
-smoke simulation and renderer here are new.
+The smoke is based on [Rocket Smoke](https://github.com/IshiakiZ/ksp-rocket-smoke) by Ishiaki
+(copyright © 2026 Ishiaki), licensed under
+[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Its code for smoke per propellant, pad
+steam, ice in trails and flame trenches was adapted and changed for this mod. The smoke simulation
+and renderer here are new.

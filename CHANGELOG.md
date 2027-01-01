@@ -3,6 +3,13 @@
 This project follows [Semantic Versioning](https://semver.org) and the
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) format.
 
+## [1.4.1] - 2027-01-01
+
+### Changed
+
+- The Rocket Smoke credit now includes its copyright notice and says that code was adapted.
+  The engines, plumes and smoke are the same as in 1.4.0.
+
 ## [1.4.0] - 2026-12-28
 
 ### Added
